@@ -370,7 +370,7 @@ class RDoc::Markup::ToRdoc < RDoc::Markup::Formatter
   # Removes preceding \\ from the suppressed crossref +target+
 
   def handle_regexp_SUPPRESSED_CROSSREF(text)
-    text.sub('\\', '')
+    text.gsub('\\', '')
   end
 
   ##
